@@ -107,7 +107,7 @@ We explicitly find a degree $4$ rational map from $X_0^*(218)$ to $\mathbb{P}^1$
 
   Sometimes it fails when the level $N$ is not squarefree. Then some modular forms are repeated and FpnpointsforQuotientcurveX0NWN() gives an upper bound instead of a correct number of points. In these cases we obtain the number of points via the model of the curve (file Fp2-points_via_model).
 
-- W14_sieve_378.txt proves that the $\mathbb Q$-gonality of $X_0^*(378)$ is greater than $4$ via Mordell-Weil sieving on the Jacobian $J_0^*(378)$. More details are in the paper and the file itself.
+- W14_sieve_378.txt proves that the $\mathbb {Q}$-gonality of $X_0^* (378)$ is greater than $4$ via Mordell-Weil sieving on the Jacobian $J_0^* (378)$. More details are in the paper and the file itself.
 
 ## Imported files
 
